@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "Four billion years pulling your tides, and the one species that "
-    "stares back only notices me when I'm full."
+    "stares back only notices me when I'm full. Two stars."
 )
 
 
